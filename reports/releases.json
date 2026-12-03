@@ -27,11 +27,11 @@
       "name": "Vite",
       "repo": "vitejs/vite",
       "release": {
-        "tag": "v8.4.0",
-        "title": "v8.4.0",
-        "publishedAt": "2026-11-26T10:57:29Z",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.0",
-        "notes": "### Features\r\n\r\n* add plugin name to hook errors ([#24107](https://github.com/vitejs/vite/issues/24107)) ([40475e5](https://github.com/vitejs/vite/commit/40475e51e785e470b09a67b23d"
+        "tag": "v8.4.1",
+        "title": "v8.4.1",
+        "publishedAt": "2026-12-02T03:21:59Z",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
+        "notes": "### Features\n\n* **css:** declare style module sizes to Rolldown ([#24230](https://github.com/vitejs/vite/issues/24230)) ([b7462b4](https://github.com/vitejs/vite/commit/b7462b45d30"
       }
     },
     {
@@ -49,11 +49,11 @@
       "name": "VS Code",
       "repo": "microsoft/vscode",
       "release": {
-        "tag": "1.148.0",
-        "title": "1.148.0",
-        "publishedAt": "2026-11-25T09:44:02Z",
-        "url": "https://github.com/microsoft/vscode/releases/tag/1.148.0",
-        "notes": "https://code.visualstudio.com/updates/v1_148"
+        "tag": "1.149.0",
+        "title": "1.149.0",
+        "publishedAt": "2026-12-02T14:32:49Z",
+        "url": "https://github.com/microsoft/vscode/releases/tag/1.149.0",
+        "notes": "https://code.visualstudio.com/updates/v1_149"
       }
     }
   ]

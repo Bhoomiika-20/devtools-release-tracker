@@ -7,9 +7,9 @@ This report changes only when tracked content changes. See Actions for check tim
 | --- | --- | --- | --- |
 | Node\.js | [nodejs/node](https://github.com/nodejs/node) | [v27\.0\.0\-alpha\.0\.2\.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0) | 2026-11-26 |
 | React | [facebook/react](https://github.com/facebook/react) | [v19\.3\.1](https://github.com/react/react/releases/tag/v19.3.1) | 2026-10-14 |
-| Vite | [vitejs/vite](https://github.com/vitejs/vite) | [v8\.4\.0](https://github.com/vitejs/vite/releases/tag/v8.4.0) | 2026-11-26 |
+| Vite | [vitejs/vite](https://github.com/vitejs/vite) | [v8\.4\.1](https://github.com/vitejs/vite/releases/tag/v8.4.1) | 2026-12-02 |
 | TypeScript | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | [v7\.0\.2](https://github.com/microsoft/TypeScript/releases/tag/v7.0.2) | 2026-08-20 |
-| VS Code | [microsoft/vscode](https://github.com/microsoft/vscode) | [1\.148\.0](https://github.com/microsoft/vscode/releases/tag/1.148.0) | 2026-11-25 |
+| VS Code | [microsoft/vscode](https://github.com/microsoft/vscode) | [1\.149\.0](https://github.com/microsoft/vscode/releases/tag/1.149.0) | 2026-12-02 |
 
 ## Release note excerpts
 
@@ -25,7 +25,7 @@ Excerpts are attributed to each linked upstream project. Follow the link for ful
 
 ### Vite
 
-\#\#\# Features  \* add plugin name to hook errors \(\[\#24107\]\(https://github\.com/vitejs/vite/issues/24107\)\) \(\[40475e5\]\(https://github\.com/vitejs/vite/commit/40475e51e785e470b09a67b23d
+\#\#\# Features  \* \*\*css:\*\* declare style module sizes to Rolldown \(\[\#24230\]\(https://github\.com/vitejs/vite/issues/24230\)\) \(\[b7462b4\]\(https://github\.com/vitejs/vite/commit/b7462b45d30
 
 ### TypeScript
 
@@ -33,5 +33,5 @@ https://devblogs\.microsoft\.com/typescript/announcing\-typescript\-7\-0/  This 
 
 ### VS Code
 
-https://code\.visualstudio\.com/updates/v1\_148
+https://code\.visualstudio\.com/updates/v1\_149
 
