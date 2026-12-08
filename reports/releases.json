@@ -27,11 +27,11 @@
       "name": "Vite",
       "repo": "vitejs/vite",
       "release": {
-        "tag": "v8.4.1",
-        "title": "v8.4.1",
-        "publishedAt": "2026-12-02T03:21:59Z",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.1",
-        "notes": "### Features\n\n* **css:** declare style module sizes to Rolldown ([#24230](https://github.com/vitejs/vite/issues/24230)) ([b7462b4](https://github.com/vitejs/vite/commit/b7462b45d30"
+        "tag": "v8.4.2",
+        "title": "v8.4.2",
+        "publishedAt": "2026-12-08T07:59:37Z",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
+        "notes": "### Features\n\n* allow `@vitejs/devtools` 0.9 as peer deps ([#24289](https://github.com/vitejs/vite/issues/24289)) ([54307dd](https://github.com/vitejs/vite/commit/54307dd110ffbeb56"
       }
     },
     {
