@@ -9,7 +9,7 @@ This report changes only when tracked content changes. See Actions for check tim
 | React | [facebook/react](https://github.com/facebook/react) | [v19\.3\.1](https://github.com/react/react/releases/tag/v19.3.1) | 2026-10-14 |
 | Vite | [vitejs/vite](https://github.com/vitejs/vite) | [v8\.4\.2](https://github.com/vitejs/vite/releases/tag/v8.4.2) | 2026-12-08 |
 | TypeScript | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | [v7\.0\.2](https://github.com/microsoft/TypeScript/releases/tag/v7.0.2) | 2026-08-20 |
-| VS Code | [microsoft/vscode](https://github.com/microsoft/vscode) | [1\.149\.0](https://github.com/microsoft/vscode/releases/tag/1.149.0) | 2026-12-02 |
+| VS Code | [microsoft/vscode](https://github.com/microsoft/vscode) | [1\.150\.0](https://github.com/microsoft/vscode/releases/tag/1.150.0) | 2026-12-09 |
 
 ## Release note excerpts
 
@@ -33,5 +33,5 @@ https://devblogs\.microsoft\.com/typescript/announcing\-typescript\-7\-0/  This 
 
 ### VS Code
 
-https://code\.visualstudio\.com/updates/v1\_149
+https://code\.visualstudio\.com/updates/v1\_150
 

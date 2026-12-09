@@ -49,11 +49,11 @@
       "name": "VS Code",
       "repo": "microsoft/vscode",
       "release": {
-        "tag": "1.149.0",
-        "title": "1.149.0",
-        "publishedAt": "2026-12-02T14:32:49Z",
-        "url": "https://github.com/microsoft/vscode/releases/tag/1.149.0",
-        "notes": "https://code.visualstudio.com/updates/v1_149"
+        "tag": "1.150.0",
+        "title": "1.150.0",
+        "publishedAt": "2026-12-09T10:54:01Z",
+        "url": "https://github.com/microsoft/vscode/releases/tag/1.150.0",
+        "notes": "https://code.visualstudio.com/updates/v1_150"
       }
     }
   ]
