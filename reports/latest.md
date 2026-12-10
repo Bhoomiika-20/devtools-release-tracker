@@ -5,7 +5,7 @@ This report changes only when tracked content changes. See Actions for check tim
 
 | Tool | Repository | Release | Published (UTC) |
 | --- | --- | --- | --- |
-| Node\.js | [nodejs/node](https://github.com/nodejs/node) | [v27\.0\.0\-alpha\.0\.2\.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0) | 2026-11-26 |
+| Node\.js | [nodejs/node](https://github.com/nodejs/node) | [v27\.0\.0\-alpha\.0\.3\.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0) | 2026-12-09 |
 | React | [facebook/react](https://github.com/facebook/react) | [v19\.3\.1](https://github.com/react/react/releases/tag/v19.3.1) | 2026-10-14 |
 | Vite | [vitejs/vite](https://github.com/vitejs/vite) | [v8\.4\.2](https://github.com/vitejs/vite/releases/tag/v8.4.2) | 2026-12-08 |
 | TypeScript | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | [v7\.0\.2](https://github.com/microsoft/TypeScript/releases/tag/v7.0.2) | 2026-08-20 |
@@ -17,7 +17,7 @@ Excerpts are attributed to each linked upstream project. Follow the link for ful
 
 ### Node\.js
 
-\#\#\# Notable Changes  \* \\\[\[\`79db466ecc\`\]\(https://github\.com/nodejs/node/commit/79db466ecc\)\] \- \*\*doc\*\*: deprecate \`util\.TextDecoder\` and \`util\.TextEncoder\` \(LiviaMedeiros\) \[\#67461\]
+\#\#\# Notable Changes  \* \\\[\[\`59423cb957\`\]\(https://github\.com/nodejs/node/commit/59423cb957\)\] \- \*\*\(SEMVER\-MINOR\)\*\* \*\*crypto\*\*: add diagnostics channel for asymmetric operations \(Jam
 
 ### React
 
@@ -25,7 +25,7 @@ Excerpts are attributed to each linked upstream project. Follow the link for ful
 
 ### Vite
 
-\#\#\# Features  \* allow \`@vitejs/devtools\` 0\.9 as peer deps \(\[\#24289\]\(https://github\.com/vitejs/vite/issues/24289\)\) \(\[54307dd\]\(https://github\.com/vitejs/vite/commit/54307dd110ffbeb56
+\#\#\# Features  \* allow \`@vitejs/devtools\` 0\.9 as peer deps \(\[\#24289\]\(https://github\.com/vitejs/vite/issues/24289\)\) \(\[54307dd\]\(https://github\.com/vitejs/vite/commit/54307dd110ffbeb
 
 ### TypeScript
 

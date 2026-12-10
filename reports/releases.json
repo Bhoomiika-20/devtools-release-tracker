@@ -5,11 +5,11 @@
       "name": "Node.js",
       "repo": "nodejs/node",
       "release": {
-        "tag": "v27.0.0-alpha.0.2.0",
-        "title": "2026-11-26, Version 27.0.0-alpha.0.2.0 (Alpha), @aduh95",
-        "publishedAt": "2026-11-26T08:45:39Z",
-        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.2.0",
-        "notes": "### Notable Changes\r\n\r\n* \\[[`79db466ecc`](https://github.com/nodejs/node/commit/79db466ecc)] - **doc**: deprecate `util.TextDecoder` and `util.TextEncoder` (LiviaMedeiros) [#67461]"
+        "tag": "v27.0.0-alpha.0.3.0",
+        "title": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
+        "publishedAt": "2026-12-09T23:40:36Z",
+        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
+        "notes": "### Notable Changes\r\n\r\n* \\[[`59423cb957`](https://github.com/nodejs/node/commit/59423cb957)] - **(SEMVER-MINOR)** **crypto**: add diagnostics channel for asymmetric operations (Jam"
       }
     },
     {
@@ -31,7 +31,7 @@
         "title": "v8.4.2",
         "publishedAt": "2026-12-08T07:59:37Z",
         "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-        "notes": "### Features\n\n* allow `@vitejs/devtools` 0.9 as peer deps ([#24289](https://github.com/vitejs/vite/issues/24289)) ([54307dd](https://github.com/vitejs/vite/commit/54307dd110ffbeb56"
+        "notes": "### Features\r\n\r\n* allow `@vitejs/devtools` 0.9 as peer deps ([#24289](https://github.com/vitejs/vite/issues/24289)) ([54307dd](https://github.com/vitejs/vite/commit/54307dd110ffbeb"
       }
     },
     {
