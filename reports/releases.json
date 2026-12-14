@@ -27,11 +27,11 @@
       "name": "Vite",
       "repo": "vitejs/vite",
       "release": {
-        "tag": "v8.4.2",
-        "title": "v8.4.2",
-        "publishedAt": "2026-12-08T07:59:37Z",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2",
-        "notes": "### Features\r\n\r\n* allow `@vitejs/devtools` 0.9 as peer deps ([#24289](https://github.com/vitejs/vite/issues/24289)) ([54307dd](https://github.com/vitejs/vite/commit/54307dd110ffbeb"
+        "tag": "v8.4.3",
+        "title": "v8.4.3",
+        "publishedAt": "2026-12-14T09:20:44Z",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
+        "notes": "### Features\r\n\r\n* **build:** support `chunkImportMap.include` of Rolldown ([#24124](https://github.com/vitejs/vite/issues/24124)) ([24d9285](https://github.com/vitejs/vite/commit/2"
       }
     },
     {

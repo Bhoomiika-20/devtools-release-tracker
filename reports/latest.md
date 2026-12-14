@@ -7,7 +7,7 @@ This report changes only when tracked content changes. See Actions for check tim
 | --- | --- | --- | --- |
 | Node\.js | [nodejs/node](https://github.com/nodejs/node) | [v27\.0\.0\-alpha\.0\.3\.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0) | 2026-12-09 |
 | React | [facebook/react](https://github.com/facebook/react) | [v19\.3\.1](https://github.com/react/react/releases/tag/v19.3.1) | 2026-10-14 |
-| Vite | [vitejs/vite](https://github.com/vitejs/vite) | [v8\.4\.2](https://github.com/vitejs/vite/releases/tag/v8.4.2) | 2026-12-08 |
+| Vite | [vitejs/vite](https://github.com/vitejs/vite) | [v8\.4\.3](https://github.com/vitejs/vite/releases/tag/v8.4.3) | 2026-12-14 |
 | TypeScript | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | [v7\.0\.2](https://github.com/microsoft/TypeScript/releases/tag/v7.0.2) | 2026-08-20 |
 | VS Code | [microsoft/vscode](https://github.com/microsoft/vscode) | [1\.150\.0](https://github.com/microsoft/vscode/releases/tag/1.150.0) | 2026-12-09 |
 
@@ -25,7 +25,7 @@ Excerpts are attributed to each linked upstream project. Follow the link for ful
 
 ### Vite
 
-\#\#\# Features  \* allow \`@vitejs/devtools\` 0\.9 as peer deps \(\[\#24289\]\(https://github\.com/vitejs/vite/issues/24289\)\) \(\[54307dd\]\(https://github\.com/vitejs/vite/commit/54307dd110ffbeb
+\#\#\# Features  \* \*\*build:\*\* support \`chunkImportMap\.include\` of Rolldown \(\[\#24124\]\(https://github\.com/vitejs/vite/issues/24124\)\) \(\[24d9285\]\(https://github\.com/vitejs/vite/commit/2
 
 ### TypeScript
 
