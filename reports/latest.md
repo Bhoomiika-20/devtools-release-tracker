@@ -7,9 +7,9 @@ This report changes only when tracked content changes. See Actions for check tim
 | --- | --- | --- | --- |
 | Node\.js | [nodejs/node](https://github.com/nodejs/node) | [v27\.0\.0\-alpha\.0\.3\.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0) | 2026-12-09 |
 | React | [facebook/react](https://github.com/facebook/react) | [v19\.3\.1](https://github.com/react/react/releases/tag/v19.3.1) | 2026-10-14 |
-| Vite | [vitejs/vite](https://github.com/vitejs/vite) | [v8\.4\.3](https://github.com/vitejs/vite/releases/tag/v8.4.3) | 2026-12-14 |
+| Vite | [vitejs/vite](https://github.com/vitejs/vite) | [v8\.4\.4](https://github.com/vitejs/vite/releases/tag/v8.4.4) | 2026-12-15 |
 | TypeScript | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | [v7\.0\.2](https://github.com/microsoft/TypeScript/releases/tag/v7.0.2) | 2026-08-20 |
-| VS Code | [microsoft/vscode](https://github.com/microsoft/vscode) | [1\.150\.0](https://github.com/microsoft/vscode/releases/tag/1.150.0) | 2026-12-09 |
+| VS Code | [microsoft/vscode](https://github.com/microsoft/vscode) | [1\.151\.0](https://github.com/microsoft/vscode/releases/tag/1.151.0) | 2026-12-15 |
 
 ## Release note excerpts
 
@@ -25,7 +25,7 @@ Excerpts are attributed to each linked upstream project. Follow the link for ful
 
 ### Vite
 
-\#\#\# Features  \* \*\*build:\*\* support \`chunkImportMap\.include\` of Rolldown \(\[\#24124\]\(https://github\.com/vitejs/vite/issues/24124\)\) \(\[24d9285\]\(https://github\.com/vitejs/vite/commit/2
+\#\#\# Features  \* point worker options and /public import errors at the source position \(\[\#24451\]\(https://github\.com/vitejs/vite/issues/24451\)\) \(\[6a8f984\]\(https://github\.com/vitejs/v
 
 ### TypeScript
 
@@ -33,5 +33,5 @@ https://devblogs\.microsoft\.com/typescript/announcing\-typescript\-7\-0/  This 
 
 ### VS Code
 
-https://code\.visualstudio\.com/updates/v1\_150
+https://code\.visualstudio\.com/updates/v1\_151
 

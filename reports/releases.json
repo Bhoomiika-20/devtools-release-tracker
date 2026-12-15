@@ -27,11 +27,11 @@
       "name": "Vite",
       "repo": "vitejs/vite",
       "release": {
-        "tag": "v8.4.3",
-        "title": "v8.4.3",
-        "publishedAt": "2026-12-14T09:20:44Z",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.3",
-        "notes": "### Features\r\n\r\n* **build:** support `chunkImportMap.include` of Rolldown ([#24124](https://github.com/vitejs/vite/issues/24124)) ([24d9285](https://github.com/vitejs/vite/commit/2"
+        "tag": "v8.4.4",
+        "title": "v8.4.4",
+        "publishedAt": "2026-12-15T11:26:29Z",
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.4",
+        "notes": "### Features\n\n* point worker options and /public import errors at the source position ([#24451](https://github.com/vitejs/vite/issues/24451)) ([6a8f984](https://github.com/vitejs/v"
       }
     },
     {
@@ -49,11 +49,11 @@
       "name": "VS Code",
       "repo": "microsoft/vscode",
       "release": {
-        "tag": "1.150.0",
-        "title": "1.150.0",
-        "publishedAt": "2026-12-09T10:54:01Z",
-        "url": "https://github.com/microsoft/vscode/releases/tag/1.150.0",
-        "notes": "https://code.visualstudio.com/updates/v1_150"
+        "tag": "1.151.0",
+        "title": "1.151",
+        "publishedAt": "2026-12-15T13:29:50Z",
+        "url": "https://github.com/microsoft/vscode/releases/tag/1.151.0",
+        "notes": "https://code.visualstudio.com/updates/v1_151"
       }
     }
   ]
