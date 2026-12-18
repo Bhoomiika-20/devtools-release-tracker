@@ -5,10 +5,10 @@ This report changes only when tracked content changes. See Actions for check tim
 
 | Tool | Repository | Release | Published (UTC) |
 | --- | --- | --- | --- |
-| Node\.js | [nodejs/node](https://github.com/nodejs/node) | [v27\.0\.0\-alpha\.0\.3\.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0) | 2026-12-09 |
+| Node\.js | [nodejs/node](https://github.com/nodejs/node) | [v27\.0\.0\-alpha\.0\.4\.0](https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0) | 2026-12-17 |
 | React | [facebook/react](https://github.com/facebook/react) | [v19\.3\.1](https://github.com/react/react/releases/tag/v19.3.1) | 2026-10-14 |
 | Vite | [vitejs/vite](https://github.com/vitejs/vite) | [v8\.4\.4](https://github.com/vitejs/vite/releases/tag/v8.4.4) | 2026-12-15 |
-| TypeScript | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | [v7\.0\.2](https://github.com/microsoft/TypeScript/releases/tag/v7.0.2) | 2026-08-20 |
+| TypeScript | [microsoft/TypeScript](https://github.com/microsoft/TypeScript) | [v7\.1\.2](https://github.com/microsoft/TypeScript/releases/tag/v7.1.2) | 2026-12-17 |
 | VS Code | [microsoft/vscode](https://github.com/microsoft/vscode) | [1\.151\.0](https://github.com/microsoft/vscode/releases/tag/1.151.0) | 2026-12-15 |
 
 ## Release note excerpts
@@ -17,7 +17,7 @@ Excerpts are attributed to each linked upstream project. Follow the link for ful
 
 ### Node\.js
 
-\#\#\# Notable Changes  \* \\\[\[\`59423cb957\`\]\(https://github\.com/nodejs/node/commit/59423cb957\)\] \- \*\*\(SEMVER\-MINOR\)\*\* \*\*crypto\*\*: add diagnostics channel for asymmetric operations \(Jam
+\#\#\# Notable Changes  \* \\\[\[\`192428e58a\`\]\(https://github\.com/nodejs/node/commit/192428e58a\)\] \- \*\*crypto\*\*: update root certificates to NSS 3\.134 \(Node\.js GitHub Bot\) \[\#68239\]\(https:/
 
 ### React
 
@@ -29,7 +29,7 @@ Excerpts are attributed to each linked upstream project. Follow the link for ful
 
 ### TypeScript
 
-https://devblogs\.microsoft\.com/typescript/announcing\-typescript\-7\-0/  This tag was originally released at: https://github\.com/microsoft/typescript\-go/releases/tag/typescript%2Fv7
+Downloads are available on \[npm\]\(https://www\.npmjs\.com/package/typescript/v/7\.1\.2\)\.
 
 ### VS Code
 

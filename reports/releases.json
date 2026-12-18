@@ -5,11 +5,11 @@
       "name": "Node.js",
       "repo": "nodejs/node",
       "release": {
-        "tag": "v27.0.0-alpha.0.3.0",
-        "title": "2026-12-09, Version 27.0.0-alpha.0.3.0 (Alpha), @aduh95",
-        "publishedAt": "2026-12-09T23:40:36Z",
-        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.3.0",
-        "notes": "### Notable Changes\r\n\r\n* \\[[`59423cb957`](https://github.com/nodejs/node/commit/59423cb957)] - **(SEMVER-MINOR)** **crypto**: add diagnostics channel for asymmetric operations (Jam"
+        "tag": "v27.0.0-alpha.0.4.0",
+        "title": "2026-12-17, Version 27.0.0-alpha.0.4.0 (Alpha), @aduh95",
+        "publishedAt": "2026-12-17T17:28:51Z",
+        "url": "https://github.com/nodejs/node/releases/tag/v27.0.0-alpha.0.4.0",
+        "notes": "### Notable Changes\n\n* \\[[`192428e58a`](https://github.com/nodejs/node/commit/192428e58a)] - **crypto**: update root certificates to NSS 3.134 (Node.js GitHub Bot) [#68239](https:/"
       }
     },
     {
@@ -38,11 +38,11 @@
       "name": "TypeScript",
       "repo": "microsoft/TypeScript",
       "release": {
-        "tag": "v7.0.2",
-        "title": "TypeScript 7.0.2",
-        "publishedAt": "2026-08-20T18:09:49Z",
-        "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.0.2",
-        "notes": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/\r\n\r\nThis tag was originally released at: https://github.com/microsoft/typescript-go/releases/tag/typescript%2Fv7"
+        "tag": "v7.1.2",
+        "title": "TypeScript 7.1.2",
+        "publishedAt": "2026-12-17T21:13:38Z",
+        "url": "https://github.com/microsoft/TypeScript/releases/tag/v7.1.2",
+        "notes": "Downloads are available on [npm](https://www.npmjs.com/package/typescript/v/7.1.2)."
       }
     },
     {
